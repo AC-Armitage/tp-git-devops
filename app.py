@@ -16,8 +16,3 @@ def moyenne(liste):
     if not liste:
         raise ValueError("Liste vide")
     return sum(liste) / len(liste)
-
-def moyenne(liste):
-    if not liste:
-        raise ValueError("Liste vide")
-    return sum(liste) / len(liste)
