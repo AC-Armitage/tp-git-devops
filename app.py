@@ -11,3 +11,8 @@ def diviser(a, b):
     if b == 0:
         raise ValueError("Division par zéro impossible")
     return a / b
+
+def moyenne(liste):
+    if not liste:
+        raise ValueError("Liste vide")
+    return sum(liste) / len(liste)
